@@ -1,0 +1,45 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated steganography files
+output/*
+!output/.gitkeep
+
+extracted/*
+!extracted/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/

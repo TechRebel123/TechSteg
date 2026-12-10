@@ -1,0 +1,6 @@
+pillow>=10.0
+numpy>=1.24
+cryptography>=42.0
+scapy>=2.5
+opencv-python>=4.8
+mutagen>=1.47
