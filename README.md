@@ -32,11 +32,11 @@ When extracting data, select the PNG image containing the hidden data
 and follow the prompts. If the data was encrypted, enter the correct
 password to recover it.
 
-## Image steganography workflow (PNG)
+## Tech steganography workflow
 
 **Hiding data**
 
-1.  Start the program and choose the image steganography option.
+1.  Start the program and choose the steganography option.
 2.  Choose the option to hide data.
 3.  Select a PNG image as the carrier.
 4.  Enter a message or choose a file to hide.
@@ -46,7 +46,7 @@ password to recover it.
 
 **Extracting data**
 
-1.  Start the program and choose the image steganography option.
+1.  Start the program and choose the steganography option.
 2.  Choose the option to extract data.
 3.  Select the PNG image that contains the hidden data.
 4.  If the data is password-protected, enter its password.
